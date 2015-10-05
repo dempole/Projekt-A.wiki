@@ -1,7 +1,7 @@
 # GER
 ## Idee 1
 ### Ein Webbasiertes Quiz mit eigener Fragen Datenbank
-Die Idee ist es eine Webseite zu erstellen die ein Quiz beheimatet.
+Die Idee ist es eine Webseite zu erstellen die ein Quiz beheimatet. <br>
 Realisiert werden könnte das mit HTML(CSS)/JS/MySQL(oder ähnliche Datenbank)
 
 Der Besucher kommt über einen Weblink auf die Webseite und es erwartet ihn eine Quizfrage. Nach Beantwortung wird die nächste Frage aus der Datenbank geladen. Nach n-Fragen ist das Quiz vorbei und man bekommt eine Auswertung
@@ -16,7 +16,7 @@ Das einfache Konzept kann vielseitig erweitert werden.
 
 Realisiert werden könnte es mit HTML(CSS)/JS/Google-Maps-API/Datenbank
 
-Der Besucher kommt über einen Weblink auf die Webseite, kann sich Registrieren und durch Eingabe von Koordinaten Punkte auf einer Karte markieren und diese mit anderen Leuten teilen. Als Beispiel dient [http://www.amcharts.com/visited_countries/](AMCHARTS) .
+Der Besucher kommt über einen Weblink auf die Webseite, kann sich Registrieren und durch Eingabe von Koordinaten Punkte auf einer Karte markieren und diese mit anderen Leuten teilen. <br> Als Beispiel dient [AMCHARTS](http://www.amcharts.com/visited_countries/) .
 
 
 # ENG
